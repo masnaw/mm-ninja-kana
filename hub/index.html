@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muda Mendunia Play — Game & Simulasi Interaktif</title>
+  <meta name="description" content="Kumpulan mini-game interaktif belajar bahasa Jepang, budaya kerja, dan persiapan karier global dari Muda Mendunia.">
+  <style>
+    :root {
+      --navy: #102B60;
+      --navy-dark: #0B1E45;
+      --blue: #159BE8;
+      --gold: #FFB800;
+      --ivory: #F9F8F5;
+      --ink: #182438;
+      --muted: #54627A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 36px 20px 48px;
+    }
+    .wrap { width: 100%; max-width: 760px; }
+    header { text-align: center; margin-bottom: 32px; }
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 5vw, 40px);
+      line-height: 1.15;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 520px;
+      color: #CBD5E1;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--ivory);
+      color: var(--ink);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+    }
+    .card--soon {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--ivory);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: none;
+    }
+    .badge {
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      background: #E6F4FD;
+      color: var(--blue);
+    }
+    .card--soon .badge {
+      background: rgba(255, 184, 0, 0.18);
+      color: var(--gold);
+    }
+    .kana-preview {
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      color: var(--blue);
+      margin-top: 2px;
+    }
+    h2 { margin: 0; font-size: 22px; color: var(--navy); }
+    .card--soon h2 { color: var(--ivory); }
+    .card p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); flex: 1; }
+    .card--soon p { color: #CBD5E1; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      margin-top: 6px;
+      transition: transform 0.12s ease, filter 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+    .cta-box {
+      text-align: center;
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(21, 155, 232, 0.14);
+      border: 1px solid rgba(21, 155, 232, 0.35);
+    }
+    .cta-box p { margin: 0 0 12px; font-size: 14px; color: #E2E8F0; }
+    .cta-link {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+    footer a { color: #93C5FD; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow">MUDA MENDUNIA PLAY</span>
+      <h1>Belajar Sambil Main, Siap Mendunia</h1>
+      <p>Kumpulan game interaktif ringan untuk latihan bahasa Jepang, etos kerja, dan persiapan karier global langsung dari browser.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <span class="badge">LIVE • 60 DETIK</span>
+        <div class="kana-preview" aria-hidden="true">あ い う え お</div>
+        <h2>Ninja Kana</h2>
+        <p>Pecahkan gelembung huruf Hiragana sesuai bacaan target sebelum melayang lewat. Tersedia mode Pemula dan 46 Hiragana lengkap!</p>
+        <a class="btn" href="./ninja-kana/">Main Ninja Kana</a>
+      </article>
+
+      <article class="card card--soon">
+        <span class="badge">SEGERA HADIR</span>
+        <h2>Detektif Berangkat Resmi</h2>
+        <p>Uji ketelitianmu memverifikasi dokumen SSW, JFT A2, dan legalitas LPK/P3MI resmi dengan stempel cepat.</p>
+      </article>
+    </section>
+
+    <div class="cta-box">
+      <p>Ingin belajar bahasa Jepang lebih terstruktur untuk persiapan JLPT N4 / JFT-Basic A2?</p>
+      <a class="cta-link" href="https://mudamendunia.id/kursus-gratis/?utm_source=mm_play_hub">Daftar Kursus Bahasa Jepang Gratis →</a>
+    </div>
+
+    <footer>
+      <a href="https://mudamendunia.id/">mudamendunia.id</a> • Belajar, Berdampak, Mendunia
+    </footer>
+  </main>
+</body>
+</html>
