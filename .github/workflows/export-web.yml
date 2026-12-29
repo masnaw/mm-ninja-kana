@@ -24,6 +24,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Download & subset Noto Sans JP (Hiragana + ASCII)
+        run: |
+          mkdir -p assets/fonts
+          python3 -m pip install --quiet fonttools
+          wget -q "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/SubsetOTF/JP/NotoSansJP-Bold.otf" -O /tmp/NotoSansJP-Bold.otf
+          pyftsubset /tmp/NotoSansJP-Bold.otf \
+            --output-file=assets/fonts/NotoSansJP-Subset.otf \
+            --unicodes="U+0020-007E,U+00A0-00FF,U+2013-2022,U+2661,U+2665,U+3040-309F"
+          ls -lh assets/fonts/NotoSansJP-Subset.otf
+          printf '\n[gui]\n\ntheme/custom_font="res://assets/fonts/NotoSansJP-Subset.otf"\n' >> project.godot
+
       - name: Download Godot & Export Templates
         run: |
           wget -q https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip
@@ -35,8 +46,9 @@ jobs:
           unzip -q Godot_v${GODOT_VERSION}_export_templates.tpz -d /tmp/templates
           mv /tmp/templates/templates/* ~/.local/share/godot/export_templates/4.8.stable/
 
-      - name: Export Ninja Kana Web Build
+      - name: Import Assets & Export Ninja Kana Web Build
         run: |
+          godot --headless --import || true
           mkdir -p dist/ninja-kana
           godot --headless --export-release "Web" dist/ninja-kana/index.html
           cp hub/index.html dist/index.html

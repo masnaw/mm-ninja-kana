@@ -75,10 +75,15 @@ var ui_root: Control
 var sfx_player: AudioStreamPlayer
 var sfx_pop: AudioStreamWAV
 var sfx_wrong: AudioStreamWAV
+var jp_font: Font = null
 
 
 func _ready() -> void:
 	randomize()
+	if ResourceLoader.exists("res://assets/fonts/NotoSansJP-Subset.otf"):
+		jp_font = load("res://assets/fonts/NotoSansJP-Subset.otf")
+	else:
+		jp_font = ThemeDB.fallback_font
 	_load_high_score()
 	_init_stars()
 	_init_sfx()
@@ -590,7 +595,7 @@ func _draw() -> void:
 		_draw_bubbles()
 
 	# Floating feedback texts
-	var font := ThemeDB.fallback_font
+	var font: Font = jp_font if jp_font else ThemeDB.fallback_font
 	for ft in float_texts:
 		var a := clampf(float(ft["life"]) / float(ft["max_life"]), 0.0, 1.0)
 		var c: Color = ft["color"]
@@ -601,7 +606,7 @@ func _draw() -> void:
 
 
 func _draw_hud(vp: Vector2) -> void:
-	var font := ThemeDB.fallback_font
+	var font: Font = jp_font if jp_font else ThemeDB.fallback_font
 
 	# Top panel background
 	draw_rect(Rect2(0, 0, vp.x, 162), DEEP_NAVY_DARK)
@@ -640,7 +645,7 @@ func _draw_hud(vp: Vector2) -> void:
 
 
 func _draw_bubbles() -> void:
-	var font := ThemeDB.fallback_font
+	var font: Font = jp_font if jp_font else ThemeDB.fallback_font
 	for b in bubbles:
 		if b["popped"]:
 			continue
