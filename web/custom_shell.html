@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0">
+	<title>Ninja Kana — mudamendunia.id</title>
+	<style>
+		:root {
+			--navy: #102B60;
+			--navy-dark: #0B1E45;
+			--blue: #159BE8;
+			--gold: #FFB800;
+			--ivory: #F9F8F5;
+		}
+		html, body, #canvas {
+			margin: 0;
+			padding: 0;
+			border: 0;
+			width: 100%;
+			height: 100%;
+		}
+		body {
+			color: var(--ivory);
+			background-color: var(--navy);
+			font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+			overflow: hidden;
+			touch-action: none;
+		}
+		#canvas {
+			display: block;
+		}
+		#canvas:focus {
+			outline: none;
+		}
+		#status {
+			position: fixed;
+			inset: 0;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			padding: 24px;
+			box-sizing: border-box;
+			background: linear-gradient(165deg, var(--navy) 0%, var(--navy-dark) 100%);
+			z-index: 10;
+			transition: opacity 0.25s ease;
+		}
+		.mm-card {
+			width: min(360px, 100%);
+			text-align: center;
+		}
+		.mm-brand {
+			display: inline-block;
+			color: var(--gold);
+			font-size: 12px;
+			font-weight: 700;
+			letter-spacing: 0.14em;
+			text-transform: uppercase;
+			margin-bottom: 14px;
+		}
+		.mm-kana {
+			font-size: 24px;
+			letter-spacing: 0.18em;
+			color: var(--blue);
+			margin-bottom: 8px;
+			animation: float 2.4s ease-in-out infinite;
+		}
+		@keyframes float {
+			0%, 100% { transform: translateY(0); }
+			50% { transform: translateY(-5px); }
+		}
+		.mm-title {
+			margin: 0 0 6px;
+			font-size: 38px;
+			font-weight: 800;
+			letter-spacing: 0.02em;
+			color: var(--ivory);
+			line-height: 1.1;
+		}
+		.mm-by {
+			margin: 0 0 28px;
+			font-size: 14px;
+			color: rgba(249, 248, 245, 0.78);
+		}
+		.mm-by strong {
+			color: var(--gold);
+			font-weight: 700;
+		}
+		.mm-progress-wrap {
+			width: 100%;
+			height: 10px;
+			background: rgba(255, 255, 255, 0.14);
+			border-radius: 999px;
+			overflow: hidden;
+			margin-bottom: 10px;
+		}
+		.mm-progress-bar {
+			height: 100%;
+			width: 0%;
+			background: linear-gradient(90deg, var(--blue), var(--gold));
+			border-radius: 999px;
+			transition: width 0.15s ease;
+		}
+		.mm-status-text {
+			font-size: 13px;
+			color: rgba(249, 248, 245, 0.75);
+			min-height: 18px;
+		}
+		.mm-tagline {
+			margin-top: 28px;
+			font-size: 12px;
+			letter-spacing: 0.04em;
+			color: rgba(249, 248, 245, 0.5);
+		}
+		#status-notice {
+			display: none;
+			margin-top: 16px;
+			background-color: #5b2b34;
+			border-radius: 12px;
+			border: 1px solid #d14343;
+			color: #ffe8e8;
+			font-size: 13px;
+			line-height: 1.45;
+			padding: 12px 16px;
+			text-align: center;
+		}
+	</style>
+	$GODOT_HEAD_INCLUDE
+</head>
+<body>
+	<canvas id="canvas">
+		Browser Anda tidak mendukung elemen canvas.
+	</canvas>
+
+	<noscript>
+		Aktifkan JavaScript untuk memainkan Ninja Kana dari mudamendunia.id.
+	</noscript>
+
+	<div id="status">
+		<div class="mm-card">
+			<div class="mm-brand">Muda Mendunia Play</div>
+			<div class="mm-kana" aria-hidden="true">あ い う え お</div>
+			<h1 class="mm-title">NINJA KANA</h1>
+			<p class="mm-by">oleh <strong>mudamendunia.id</strong></p>
+
+			<div class="mm-progress-wrap" id="mm-progress-wrap">
+				<div class="mm-progress-bar" id="mm-progress-bar"></div>
+			</div>
+			<div class="mm-status-text" id="mm-status-text">Menyiapkan permainan...</div>
+			<div id="status-notice"></div>
+
+			<div class="mm-tagline">Belajar, Berdampak, Mendunia</div>
+		</div>
+	</div>
+
+	<script src="$GODOT_URL"></script>
+	<script>
+const GODOT_CONFIG = $GODOT_CONFIG;
+const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const progressWrap = document.getElementById('mm-progress-wrap');
+	const progressBar = document.getElementById('mm-progress-bar');
+	const statusText = document.getElementById('mm-status-text');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+
+	function hideOverlay() {
+		if (!initializing) return;
+		initializing = false;
+		statusOverlay.style.opacity = '0';
+		setTimeout(() => {
+			statusOverlay.remove();
+		}, 260);
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		const msg = (err instanceof Error) ? err.message : (typeof err === 'string' ? err : 'Terjadi kesalahan saat memuat permainan.');
+		progressWrap.style.display = 'none';
+		statusText.style.display = 'none';
+		statusNotice.style.display = 'block';
+		statusNotice.textContent = msg;
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		displayFailureNotice('Browser belum mendukung fitur yang diperlukan:\n' + missing.join(', '));
+	} else {
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					const pct = Math.min(100, Math.round((current / total) * 100));
+					progressBar.style.width = pct + '%';
+					statusText.textContent = 'Memuat Ninja Kana... ' + pct + '%';
+				} else {
+					progressBar.style.width = '30%';
+					statusText.textContent = 'Memuat Ninja Kana...';
+				}
+			},
+		}).then(() => {
+			progressBar.style.width = '100%';
+			statusText.textContent = 'Siap dimainkan!';
+			hideOverlay();
+		}, displayFailureNotice);
+	}
+}());
+	</script>
+</body>
+</html>
