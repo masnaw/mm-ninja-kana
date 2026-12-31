@@ -51,6 +51,7 @@ jobs:
           godot --headless --import || true
           mkdir -p dist/ninja-kana
           godot --headless --export-release "Web" dist/ninja-kana/index.html
+          cp -r flashcard dist/flashcard
           cp hub/index.html dist/index.html
           echo "play.mudamendunia.id" > dist/CNAME
 

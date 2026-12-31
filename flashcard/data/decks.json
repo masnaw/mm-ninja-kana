@@ -1,0 +1,1449 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "hiragana-46",
+      "title": "Hiragana Dasar (46 Aksara)",
+      "shortTitle": "Hiragana",
+      "type": "kana",
+      "cards": [
+        {
+          "id": "h-1",
+          "front": "あ",
+          "audioText": "あ",
+          "hint": "Huruf Hiragana",
+          "romaji": "a",
+          "meaning": "Dibaca \"a\"",
+          "exampleJp": "あい (ai)",
+          "exampleId": "Cinta"
+        },
+        {
+          "id": "h-2",
+          "front": "い",
+          "audioText": "い",
+          "hint": "Huruf Hiragana",
+          "romaji": "i",
+          "meaning": "Dibaca \"i\"",
+          "exampleJp": "いえ (ie)",
+          "exampleId": "Rumah"
+        },
+        {
+          "id": "h-3",
+          "front": "う",
+          "audioText": "う",
+          "hint": "Huruf Hiragana",
+          "romaji": "u",
+          "meaning": "Dibaca \"u\"",
+          "exampleJp": "うみ (umi)",
+          "exampleId": "Laut"
+        },
+        {
+          "id": "h-4",
+          "front": "え",
+          "audioText": "え",
+          "hint": "Huruf Hiragana",
+          "romaji": "e",
+          "meaning": "Dibaca \"e\"",
+          "exampleJp": "えき (eki)",
+          "exampleId": "Stasiun"
+        },
+        {
+          "id": "h-5",
+          "front": "お",
+          "audioText": "お",
+          "hint": "Huruf Hiragana",
+          "romaji": "o",
+          "meaning": "Dibaca \"o\"",
+          "exampleJp": "おちゃ (ocha)",
+          "exampleId": "Teh"
+        },
+        {
+          "id": "h-6",
+          "front": "か",
+          "audioText": "か",
+          "hint": "Huruf Hiragana",
+          "romaji": "ka",
+          "meaning": "Dibaca \"ka\"",
+          "exampleJp": "かお (kao)",
+          "exampleId": "Wajah"
+        },
+        {
+          "id": "h-7",
+          "front": "き",
+          "audioText": "き",
+          "hint": "Huruf Hiragana",
+          "romaji": "ki",
+          "meaning": "Dibaca \"ki\"",
+          "exampleJp": "きく (kiku)",
+          "exampleId": "Mendengar"
+        },
+        {
+          "id": "h-8",
+          "front": "く",
+          "audioText": "く",
+          "hint": "Huruf Hiragana",
+          "romaji": "ku",
+          "meaning": "Dibaca \"ku\"",
+          "exampleJp": "くつ (kutsu)",
+          "exampleId": "Sepatu"
+        },
+        {
+          "id": "h-9",
+          "front": "け",
+          "audioText": "け",
+          "hint": "Huruf Hiragana",
+          "romaji": "ke",
+          "meaning": "Dibaca \"ke\"",
+          "exampleJp": "けさ (kesa)",
+          "exampleId": "Pagi ini"
+        },
+        {
+          "id": "h-10",
+          "front": "こ",
+          "audioText": "こ",
+          "hint": "Huruf Hiragana",
+          "romaji": "ko",
+          "meaning": "Dibaca \"ko\"",
+          "exampleJp": "こえ (koe)",
+          "exampleId": "Suara"
+        },
+        {
+          "id": "h-11",
+          "front": "さ",
+          "audioText": "さ",
+          "hint": "Huruf Hiragana",
+          "romaji": "sa",
+          "meaning": "Dibaca \"sa\"",
+          "exampleJp": "さけ (sake)",
+          "exampleId": "Minuman sake"
+        },
+        {
+          "id": "h-12",
+          "front": "し",
+          "audioText": "し",
+          "hint": "Huruf Hiragana",
+          "romaji": "shi",
+          "meaning": "Dibaca \"shi\"",
+          "exampleJp": "しごと (shigoto)",
+          "exampleId": "Pekerjaan"
+        },
+        {
+          "id": "h-13",
+          "front": "す",
+          "audioText": "す",
+          "hint": "Huruf Hiragana",
+          "romaji": "su",
+          "meaning": "Dibaca \"su\"",
+          "exampleJp": "すし (sushi)",
+          "exampleId": "Sushi"
+        },
+        {
+          "id": "h-14",
+          "front": "せ",
+          "audioText": "せ",
+          "hint": "Huruf Hiragana",
+          "romaji": "se",
+          "meaning": "Dibaca \"se\"",
+          "exampleJp": "せんせい (sensei)",
+          "exampleId": "Guru"
+        },
+        {
+          "id": "h-15",
+          "front": "そ",
+          "audioText": "そ",
+          "hint": "Huruf Hiragana",
+          "romaji": "so",
+          "meaning": "Dibaca \"so\"",
+          "exampleJp": "そら (sora)",
+          "exampleId": "Langit"
+        },
+        {
+          "id": "h-16",
+          "front": "た",
+          "audioText": "た",
+          "hint": "Huruf Hiragana",
+          "romaji": "ta",
+          "meaning": "Dibaca \"ta\"",
+          "exampleJp": "たべる (taberu)",
+          "exampleId": "Makan"
+        },
+        {
+          "id": "h-17",
+          "front": "ち",
+          "audioText": "ち",
+          "hint": "Huruf Hiragana",
+          "romaji": "chi",
+          "meaning": "Dibaca \"chi\"",
+          "exampleJp": "ちず (chizu)",
+          "exampleId": "Peta"
+        },
+        {
+          "id": "h-18",
+          "front": "つ",
+          "audioText": "つ",
+          "hint": "Huruf Hiragana",
+          "romaji": "tsu",
+          "meaning": "Dibaca \"tsu\"",
+          "exampleJp": "つき (tsuki)",
+          "exampleId": "Bulan"
+        },
+        {
+          "id": "h-19",
+          "front": "て",
+          "audioText": "て",
+          "hint": "Huruf Hiragana",
+          "romaji": "te",
+          "meaning": "Dibaca \"te\"",
+          "exampleJp": "てがみ (tegami)",
+          "exampleId": "Surat"
+        },
+        {
+          "id": "h-20",
+          "front": "と",
+          "audioText": "と",
+          "hint": "Huruf Hiragana",
+          "romaji": "to",
+          "meaning": "Dibaca \"to\"",
+          "exampleJp": "とけい (tokei)",
+          "exampleId": "Jam"
+        },
+        {
+          "id": "h-21",
+          "front": "な",
+          "audioText": "な",
+          "hint": "Huruf Hiragana",
+          "romaji": "na",
+          "meaning": "Dibaca \"na\"",
+          "exampleJp": "なまえ (namae)",
+          "exampleId": "Nama"
+        },
+        {
+          "id": "h-22",
+          "front": "に",
+          "audioText": "に",
+          "hint": "Huruf Hiragana",
+          "romaji": "ni",
+          "meaning": "Dibaca \"ni\"",
+          "exampleJp": "にほん (nihon)",
+          "exampleId": "Jepang"
+        },
+        {
+          "id": "h-23",
+          "front": "ぬ",
+          "audioText": "ぬ",
+          "hint": "Huruf Hiragana",
+          "romaji": "nu",
+          "meaning": "Dibaca \"nu\"",
+          "exampleJp": "ぬの (nuno)",
+          "exampleId": "Kain"
+        },
+        {
+          "id": "h-24",
+          "front": "ね",
+          "audioText": "ね",
+          "hint": "Huruf Hiragana",
+          "romaji": "ne",
+          "meaning": "Dibaca \"ne\"",
+          "exampleJp": "ねこ (neko)",
+          "exampleId": "Kucing"
+        },
+        {
+          "id": "h-25",
+          "front": "の",
+          "audioText": "の",
+          "hint": "Huruf Hiragana",
+          "romaji": "no",
+          "meaning": "Dibaca \"no\"",
+          "exampleJp": "のむ (nomu)",
+          "exampleId": "Minum"
+        },
+        {
+          "id": "h-26",
+          "front": "は",
+          "audioText": "は",
+          "hint": "Huruf Hiragana",
+          "romaji": "ha",
+          "meaning": "Dibaca \"ha\"",
+          "exampleJp": "はたらく (hataraku)",
+          "exampleId": "Bekerja"
+        },
+        {
+          "id": "h-27",
+          "front": "ひ",
+          "audioText": "ひ",
+          "hint": "Huruf Hiragana",
+          "romaji": "hi",
+          "meaning": "Dibaca \"hi\"",
+          "exampleJp": "ひと (hito)",
+          "exampleId": "Orang"
+        },
+        {
+          "id": "h-28",
+          "front": "ふ",
+          "audioText": "ふ",
+          "hint": "Huruf Hiragana",
+          "romaji": "fu",
+          "meaning": "Dibaca \"fu\"",
+          "exampleJp": "ふゆ (fuyu)",
+          "exampleId": "Musim dingin"
+        },
+        {
+          "id": "h-29",
+          "front": "へ",
+          "audioText": "へ",
+          "hint": "Huruf Hiragana",
+          "romaji": "he",
+          "meaning": "Dibaca \"he\"",
+          "exampleJp": "へや (heya)",
+          "exampleId": "Kamar"
+        },
+        {
+          "id": "h-30",
+          "front": "ほ",
+          "audioText": "ほ",
+          "hint": "Huruf Hiragana",
+          "romaji": "ho",
+          "meaning": "Dibaca \"ho\"",
+          "exampleJp": "ほん (hon)",
+          "exampleId": "Buku"
+        },
+        {
+          "id": "h-31",
+          "front": "ま",
+          "audioText": "ま",
+          "hint": "Huruf Hiragana",
+          "romaji": "ma",
+          "meaning": "Dibaca \"ma\"",
+          "exampleJp": "まち (machi)",
+          "exampleId": "Kota"
+        },
+        {
+          "id": "h-32",
+          "front": "み",
+          "audioText": "み",
+          "hint": "Huruf Hiragana",
+          "romaji": "mi",
+          "meaning": "Dibaca \"mi\"",
+          "exampleJp": "みず (mizu)",
+          "exampleId": "Air"
+        },
+        {
+          "id": "h-33",
+          "front": "む",
+          "audioText": "む",
+          "hint": "Huruf Hiragana",
+          "romaji": "mu",
+          "meaning": "Dibaca \"mu\"",
+          "exampleJp": "むし (mushi)",
+          "exampleId": "Serangga"
+        },
+        {
+          "id": "h-34",
+          "front": "め",
+          "audioText": "め",
+          "hint": "Huruf Hiragana",
+          "romaji": "me",
+          "meaning": "Dibaca \"me\"",
+          "exampleJp": "めがね (megane)",
+          "exampleId": "Kacamata"
+        },
+        {
+          "id": "h-35",
+          "front": "も",
+          "audioText": "も",
+          "hint": "Huruf Hiragana",
+          "romaji": "mo",
+          "meaning": "Dibaca \"mo\"",
+          "exampleJp": "もり (mori)",
+          "exampleId": "Hutan"
+        },
+        {
+          "id": "h-36",
+          "front": "や",
+          "audioText": "や",
+          "hint": "Huruf Hiragana",
+          "romaji": "ya",
+          "meaning": "Dibaca \"ya\"",
+          "exampleJp": "やま (yama)",
+          "exampleId": "Gunung"
+        },
+        {
+          "id": "h-37",
+          "front": "ゆ",
+          "audioText": "ゆ",
+          "hint": "Huruf Hiragana",
+          "romaji": "yu",
+          "meaning": "Dibaca \"yu\"",
+          "exampleJp": "ゆき (yuki)",
+          "exampleId": "Salju"
+        },
+        {
+          "id": "h-38",
+          "front": "よ",
+          "audioText": "よ",
+          "hint": "Huruf Hiragana",
+          "romaji": "yo",
+          "meaning": "Dibaca \"yo\"",
+          "exampleJp": "よる (yoru)",
+          "exampleId": "Malam"
+        },
+        {
+          "id": "h-39",
+          "front": "ら",
+          "audioText": "ら",
+          "hint": "Huruf Hiragana",
+          "romaji": "ra",
+          "meaning": "Dibaca \"ra\"",
+          "exampleJp": "らいねん (rainen)",
+          "exampleId": "Tahun depan"
+        },
+        {
+          "id": "h-40",
+          "front": "り",
+          "audioText": "り",
+          "hint": "Huruf Hiragana",
+          "romaji": "ri",
+          "meaning": "Dibaca \"ri\"",
+          "exampleJp": "りんご (ringo)",
+          "exampleId": "Apel"
+        },
+        {
+          "id": "h-41",
+          "front": "る",
+          "audioText": "る",
+          "hint": "Huruf Hiragana",
+          "romaji": "ru",
+          "meaning": "Dibaca \"ru\"",
+          "exampleJp": "るす (rusu)",
+          "exampleId": "Tidak di rumah"
+        },
+        {
+          "id": "h-42",
+          "front": "れ",
+          "audioText": "れ",
+          "hint": "Huruf Hiragana",
+          "romaji": "re",
+          "meaning": "Dibaca \"re\"",
+          "exampleJp": "れんしゅう (renshuu)",
+          "exampleId": "Latihan"
+        },
+        {
+          "id": "h-43",
+          "front": "ろ",
+          "audioText": "ろ",
+          "hint": "Huruf Hiragana",
+          "romaji": "ro",
+          "meaning": "Dibaca \"ro\"",
+          "exampleJp": "ろく (roku)",
+          "exampleId": "Enam"
+        },
+        {
+          "id": "h-44",
+          "front": "わ",
+          "audioText": "わ",
+          "hint": "Huruf Hiragana",
+          "romaji": "wa",
+          "meaning": "Dibaca \"wa\"",
+          "exampleJp": "わたし (watashi)",
+          "exampleId": "Saya"
+        },
+        {
+          "id": "h-45",
+          "front": "を",
+          "audioText": "を",
+          "hint": "Huruf Hiragana",
+          "romaji": "wo / o",
+          "meaning": "Dibaca \"wo / o\"",
+          "exampleJp": "ほんをよむ (hon o yomu)",
+          "exampleId": "Membaca buku"
+        },
+        {
+          "id": "h-46",
+          "front": "ん",
+          "audioText": "ん",
+          "hint": "Huruf Hiragana",
+          "romaji": "n",
+          "meaning": "Dibaca \"n\"",
+          "exampleJp": "でんしゃ (densha)",
+          "exampleId": "Kereta"
+        }
+      ]
+    },
+    {
+      "id": "katakana-46",
+      "title": "Katakana Dasar (46 Aksara)",
+      "shortTitle": "Katakana",
+      "type": "kana",
+      "cards": [
+        {
+          "id": "k-1",
+          "front": "ア",
+          "audioText": "ア",
+          "hint": "Huruf Katakana",
+          "romaji": "a",
+          "meaning": "Dibaca \"a\"",
+          "exampleJp": "アジア (ajia)",
+          "exampleId": "Asia"
+        },
+        {
+          "id": "k-2",
+          "front": "イ",
+          "audioText": "イ",
+          "hint": "Huruf Katakana",
+          "romaji": "i",
+          "meaning": "Dibaca \"i\"",
+          "exampleJp": "インドネシア (indoneshia)",
+          "exampleId": "Indonesia"
+        },
+        {
+          "id": "k-3",
+          "front": "ウ",
+          "audioText": "ウ",
+          "hint": "Huruf Katakana",
+          "romaji": "u",
+          "meaning": "Dibaca \"u\"",
+          "exampleJp": "ウイルス (uirusu)",
+          "exampleId": "Virus"
+        },
+        {
+          "id": "k-4",
+          "front": "エ",
+          "audioText": "エ",
+          "hint": "Huruf Katakana",
+          "romaji": "e",
+          "meaning": "Dibaca \"e\"",
+          "exampleJp": "エアコン (eakon)",
+          "exampleId": "AC"
+        },
+        {
+          "id": "k-5",
+          "front": "オ",
+          "audioText": "オ",
+          "hint": "Huruf Katakana",
+          "romaji": "o",
+          "meaning": "Dibaca \"o\"",
+          "exampleJp": "オフィス (ofisu)",
+          "exampleId": "Kantor"
+        },
+        {
+          "id": "k-6",
+          "front": "カ",
+          "audioText": "カ",
+          "hint": "Huruf Katakana",
+          "romaji": "ka",
+          "meaning": "Dibaca \"ka\"",
+          "exampleJp": "カメラ (kamera)",
+          "exampleId": "Kamera"
+        },
+        {
+          "id": "k-7",
+          "front": "キ",
+          "audioText": "キ",
+          "hint": "Huruf Katakana",
+          "romaji": "ki",
+          "meaning": "Dibaca \"ki\"",
+          "exampleJp": "キッチン (kicchin)",
+          "exampleId": "Dapur"
+        },
+        {
+          "id": "k-8",
+          "front": "ク",
+          "audioText": "ク",
+          "hint": "Huruf Katakana",
+          "romaji": "ku",
+          "meaning": "Dibaca \"ku\"",
+          "exampleJp": "クラス (kurasu)",
+          "exampleId": "Kelas"
+        },
+        {
+          "id": "k-9",
+          "front": "ケ",
+          "audioText": "ケ",
+          "hint": "Huruf Katakana",
+          "romaji": "ke",
+          "meaning": "Dibaca \"ke\"",
+          "exampleJp": "ケーキ (keeki)",
+          "exampleId": "Kue"
+        },
+        {
+          "id": "k-10",
+          "front": "コ",
+          "audioText": "コ",
+          "hint": "Huruf Katakana",
+          "romaji": "ko",
+          "meaning": "Dibaca \"ko\"",
+          "exampleJp": "コーヒー (koohii)",
+          "exampleId": "Kopi"
+        },
+        {
+          "id": "k-11",
+          "front": "サ",
+          "audioText": "サ",
+          "hint": "Huruf Katakana",
+          "romaji": "sa",
+          "meaning": "Dibaca \"sa\"",
+          "exampleJp": "サイン (sain)",
+          "exampleId": "Tanda tangan"
+        },
+        {
+          "id": "k-12",
+          "front": "シ",
+          "audioText": "シ",
+          "hint": "Huruf Katakana",
+          "romaji": "shi",
+          "meaning": "Dibaca \"shi\"",
+          "exampleJp": "シフト (shifuto)",
+          "exampleId": "Shift kerja"
+        },
+        {
+          "id": "k-13",
+          "front": "ス",
+          "audioText": "ス",
+          "hint": "Huruf Katakana",
+          "romaji": "su",
+          "meaning": "Dibaca \"su\"",
+          "exampleJp": "スーパー (suupaa)",
+          "exampleId": "Supermarket"
+        },
+        {
+          "id": "k-14",
+          "front": "セ",
+          "audioText": "セ",
+          "hint": "Huruf Katakana",
+          "romaji": "se",
+          "meaning": "Dibaca \"se\"",
+          "exampleJp": "センター (sentaa)",
+          "exampleId": "Pusat"
+        },
+        {
+          "id": "k-15",
+          "front": "ソ",
+          "audioText": "ソ",
+          "hint": "Huruf Katakana",
+          "romaji": "so",
+          "meaning": "Dibaca \"so\"",
+          "exampleJp": "ソフト (sofuto)",
+          "exampleId": "Perangkat lunak"
+        },
+        {
+          "id": "k-16",
+          "front": "タ",
+          "audioText": "タ",
+          "hint": "Huruf Katakana",
+          "romaji": "ta",
+          "meaning": "Dibaca \"ta\"",
+          "exampleJp": "タオル (taoru)",
+          "exampleId": "Handuk"
+        },
+        {
+          "id": "k-17",
+          "front": "チ",
+          "audioText": "チ",
+          "hint": "Huruf Katakana",
+          "romaji": "chi",
+          "meaning": "Dibaca \"chi\"",
+          "exampleJp": "チケット (chiketto)",
+          "exampleId": "Tiket"
+        },
+        {
+          "id": "k-18",
+          "front": "ツ",
+          "audioText": "ツ",
+          "hint": "Huruf Katakana",
+          "romaji": "tsu",
+          "meaning": "Dibaca \"tsu\"",
+          "exampleJp": "ツアー (tsuaa)",
+          "exampleId": "Tur"
+        },
+        {
+          "id": "k-19",
+          "front": "テ",
+          "audioText": "テ",
+          "hint": "Huruf Katakana",
+          "romaji": "te",
+          "meaning": "Dibaca \"te\"",
+          "exampleJp": "テスト (tesuto)",
+          "exampleId": "Tes / ujian"
+        },
+        {
+          "id": "k-20",
+          "front": "ト",
+          "audioText": "ト",
+          "hint": "Huruf Katakana",
+          "romaji": "to",
+          "meaning": "Dibaca \"to\"",
+          "exampleJp": "トイレ (toire)",
+          "exampleId": "Toilet"
+        },
+        {
+          "id": "k-21",
+          "front": "ナ",
+          "audioText": "ナ",
+          "hint": "Huruf Katakana",
+          "romaji": "na",
+          "meaning": "Dibaca \"na\"",
+          "exampleJp": "ナイフ (naifu)",
+          "exampleId": "Pisau"
+        },
+        {
+          "id": "k-22",
+          "front": "ニ",
+          "audioText": "ニ",
+          "hint": "Huruf Katakana",
+          "romaji": "ni",
+          "meaning": "Dibaca \"ni\"",
+          "exampleJp": "ニュース (nyuusu)",
+          "exampleId": "Berita"
+        },
+        {
+          "id": "k-23",
+          "front": "ヌ",
+          "audioText": "ヌ",
+          "hint": "Huruf Katakana",
+          "romaji": "nu",
+          "meaning": "Dibaca \"nu\"",
+          "exampleJp": "ヌードル (nuudoru)",
+          "exampleId": "Mi"
+        },
+        {
+          "id": "k-24",
+          "front": "ネ",
+          "audioText": "ネ",
+          "hint": "Huruf Katakana",
+          "romaji": "ne",
+          "meaning": "Dibaca \"ne\"",
+          "exampleJp": "ネット (netto)",
+          "exampleId": "Internet"
+        },
+        {
+          "id": "k-25",
+          "front": "ノ",
+          "audioText": "ノ",
+          "hint": "Huruf Katakana",
+          "romaji": "no",
+          "meaning": "Dibaca \"no\"",
+          "exampleJp": "ノート (nooto)",
+          "exampleId": "Buku catatan"
+        },
+        {
+          "id": "k-26",
+          "front": "ハ",
+          "audioText": "ハ",
+          "hint": "Huruf Katakana",
+          "romaji": "ha",
+          "meaning": "Dibaca \"ha\"",
+          "exampleJp": "ハンバーガー (hanbaagaa)",
+          "exampleId": "Hamburger"
+        },
+        {
+          "id": "k-27",
+          "front": "ヒ",
+          "audioText": "ヒ",
+          "hint": "Huruf Katakana",
+          "romaji": "hi",
+          "meaning": "Dibaca \"hi\"",
+          "exampleJp": "ヒーター (hiitaa)",
+          "exampleId": "Pemanas"
+        },
+        {
+          "id": "k-28",
+          "front": "フ",
+          "audioText": "フ",
+          "hint": "Huruf Katakana",
+          "romaji": "fu",
+          "meaning": "Dibaca \"fu\"",
+          "exampleJp": "ファイル (fairu)",
+          "exampleId": "Berkas"
+        },
+        {
+          "id": "k-29",
+          "front": "ヘ",
+          "audioText": "ヘ",
+          "hint": "Huruf Katakana",
+          "romaji": "he",
+          "meaning": "Dibaca \"he\"",
+          "exampleJp": "ヘルメット (herumetto)",
+          "exampleId": "Helm"
+        },
+        {
+          "id": "k-30",
+          "front": "ホ",
+          "audioText": "ホ",
+          "hint": "Huruf Katakana",
+          "romaji": "ho",
+          "meaning": "Dibaca \"ho\"",
+          "exampleJp": "ホテル (hoteru)",
+          "exampleId": "Hotel"
+        },
+        {
+          "id": "k-31",
+          "front": "マ",
+          "audioText": "マ",
+          "hint": "Huruf Katakana",
+          "romaji": "ma",
+          "meaning": "Dibaca \"ma\"",
+          "exampleJp": "マスク (masuku)",
+          "exampleId": "Masker"
+        },
+        {
+          "id": "k-32",
+          "front": "ミ",
+          "audioText": "ミ",
+          "hint": "Huruf Katakana",
+          "romaji": "mi",
+          "meaning": "Dibaca \"mi\"",
+          "exampleJp": "ミルク (miruku)",
+          "exampleId": "Susu"
+        },
+        {
+          "id": "k-33",
+          "front": "ム",
+          "audioText": "ム",
+          "hint": "Huruf Katakana",
+          "romaji": "mu",
+          "meaning": "Dibaca \"mu\"",
+          "exampleJp": "チーム (chiimu)",
+          "exampleId": "Tim"
+        },
+        {
+          "id": "k-34",
+          "front": "メ",
+          "audioText": "メ",
+          "hint": "Huruf Katakana",
+          "romaji": "me",
+          "meaning": "Dibaca \"me\"",
+          "exampleJp": "メール (meeru)",
+          "exampleId": "Email"
+        },
+        {
+          "id": "k-35",
+          "front": "モ",
+          "audioText": "モ",
+          "hint": "Huruf Katakana",
+          "romaji": "mo",
+          "meaning": "Dibaca \"mo\"",
+          "exampleJp": "モニター (monitaa)",
+          "exampleId": "Monitor"
+        },
+        {
+          "id": "k-36",
+          "front": "ヤ",
+          "audioText": "ヤ",
+          "hint": "Huruf Katakana",
+          "romaji": "ya",
+          "meaning": "Dibaca \"ya\"",
+          "exampleJp": "タイヤ (taiya)",
+          "exampleId": "Ban"
+        },
+        {
+          "id": "k-37",
+          "front": "ユ",
+          "audioText": "ユ",
+          "hint": "Huruf Katakana",
+          "romaji": "yu",
+          "meaning": "Dibaca \"yu\"",
+          "exampleJp": "ユニフォーム (yunifoomu)",
+          "exampleId": "Seragam"
+        },
+        {
+          "id": "k-38",
+          "front": "ヨ",
+          "audioText": "ヨ",
+          "hint": "Huruf Katakana",
+          "romaji": "yo",
+          "meaning": "Dibaca \"yo\"",
+          "exampleJp": "ヨーグルト (yooguruto)",
+          "exampleId": "Yogurt"
+        },
+        {
+          "id": "k-39",
+          "front": "ラ",
+          "audioText": "ラ",
+          "hint": "Huruf Katakana",
+          "romaji": "ra",
+          "meaning": "Dibaca \"ra\"",
+          "exampleJp": "ランチ (ranchi)",
+          "exampleId": "Makan siang"
+        },
+        {
+          "id": "k-40",
+          "front": "リ",
+          "audioText": "リ",
+          "hint": "Huruf Katakana",
+          "romaji": "ri",
+          "meaning": "Dibaca \"ri\"",
+          "exampleJp": "リーダー (riidaa)",
+          "exampleId": "Pemimpin"
+        },
+        {
+          "id": "k-41",
+          "front": "ル",
+          "audioText": "ル",
+          "hint": "Huruf Katakana",
+          "romaji": "ru",
+          "meaning": "Dibaca \"ru\"",
+          "exampleJp": "ルール (ruuru)",
+          "exampleId": "Aturan"
+        },
+        {
+          "id": "k-42",
+          "front": "レ",
+          "audioText": "レ",
+          "hint": "Huruf Katakana",
+          "romaji": "re",
+          "meaning": "Dibaca \"re\"",
+          "exampleJp": "レジ (reji)",
+          "exampleId": "Kasir"
+        },
+        {
+          "id": "k-43",
+          "front": "ロ",
+          "audioText": "ロ",
+          "hint": "Huruf Katakana",
+          "romaji": "ro",
+          "meaning": "Dibaca \"ro\"",
+          "exampleJp": "ロビー (robii)",
+          "exampleId": "Lobi"
+        },
+        {
+          "id": "k-44",
+          "front": "ワ",
+          "audioText": "ワ",
+          "hint": "Huruf Katakana",
+          "romaji": "wa",
+          "meaning": "Dibaca \"wa\"",
+          "exampleJp": "ワイシャツ (waishatsu)",
+          "exampleId": "Kemeja"
+        },
+        {
+          "id": "k-45",
+          "front": "ヲ",
+          "audioText": "ヲ",
+          "hint": "Huruf Katakana",
+          "romaji": "wo / o",
+          "meaning": "Dibaca \"wo / o\"",
+          "exampleJp": "を (partikel)",
+          "exampleId": "Jarang dipakai di kata modern"
+        },
+        {
+          "id": "k-46",
+          "front": "ン",
+          "audioText": "ン",
+          "hint": "Huruf Katakana",
+          "romaji": "n",
+          "meaning": "Dibaca \"n\"",
+          "exampleJp": "パン (pan)",
+          "exampleId": "Roti"
+        }
+      ]
+    },
+    {
+      "id": "vocab-n5-50",
+      "title": "Kosakata Kerja & Sehari-hari N5",
+      "shortTitle": "Kosakata N5",
+      "type": "vocab",
+      "cards": [
+        {
+          "id": "v-1",
+          "front": "おはよう",
+          "audioText": "おはよう",
+          "hint": "Kosakata N5",
+          "romaji": "ohayou",
+          "meaning": "Selamat pagi (santai)",
+          "exampleJp": "おはようございます。",
+          "exampleId": "Selamat pagi (sopan)."
+        },
+        {
+          "id": "v-2",
+          "front": "こんにちは",
+          "audioText": "こんにちは",
+          "hint": "Kosakata N5",
+          "romaji": "konnichiwa",
+          "meaning": "Selamat siang / halo",
+          "exampleJp": "こんにちは、はじめまして。",
+          "exampleId": "Halo, salam kenal."
+        },
+        {
+          "id": "v-3",
+          "front": "ありがとう",
+          "audioText": "ありがとう",
+          "hint": "Kosakata N5",
+          "romaji": "arigatou",
+          "meaning": "Terima kasih",
+          "exampleJp": "ありがとうございます。",
+          "exampleId": "Terima kasih banyak."
+        },
+        {
+          "id": "v-4",
+          "front": "すみません",
+          "audioText": "すみません",
+          "hint": "Kosakata N5",
+          "romaji": "sumimasen",
+          "meaning": "Permisi / maaf",
+          "exampleJp": "すみません、もういちどおねがいします。",
+          "exampleId": "Maaf, tolong ulangi sekali lagi."
+        },
+        {
+          "id": "v-5",
+          "front": "おねがいします",
+          "audioText": "おねがいします",
+          "hint": "Kosakata N5",
+          "romaji": "onegaishimasu",
+          "meaning": "Mohon bantuannya / tolong",
+          "exampleJp": "よろしくおねがいします。",
+          "exampleId": "Mohon bimbingannya."
+        },
+        {
+          "id": "v-6",
+          "front": "はい",
+          "audioText": "はい",
+          "hint": "Kosakata N5",
+          "romaji": "hai",
+          "meaning": "Ya / mengerti",
+          "exampleJp": "はい、わかりました。",
+          "exampleId": "Ya, saya mengerti."
+        },
+        {
+          "id": "v-7",
+          "front": "いいえ",
+          "audioText": "いいえ",
+          "hint": "Kosakata N5",
+          "romaji": "iie",
+          "meaning": "Tidak",
+          "exampleJp": "いいえ、ちがいます。",
+          "exampleId": "Tidak, bukan itu."
+        },
+        {
+          "id": "v-8",
+          "front": "わかりました",
+          "audioText": "わかりました",
+          "hint": "Kosakata N5",
+          "romaji": "wakarimashita",
+          "meaning": "Sudah mengerti",
+          "exampleJp": "よくわかりました。",
+          "exampleId": "Saya sudah paham."
+        },
+        {
+          "id": "v-9",
+          "front": "わかりません",
+          "audioText": "わかりません",
+          "hint": "Kosakata N5",
+          "romaji": "wakarimasen",
+          "meaning": "Tidak mengerti",
+          "exampleJp": "ちょっとわかりません。",
+          "exampleId": "Saya kurang mengerti."
+        },
+        {
+          "id": "v-10",
+          "front": "しごと",
+          "audioText": "しごと",
+          "hint": "Kosakata N5",
+          "romaji": "shigoto",
+          "meaning": "Pekerjaan",
+          "exampleJp": "しごとはたのしいです。",
+          "exampleId": "Pekerjaannya menyenangkan."
+        },
+        {
+          "id": "v-11",
+          "front": "かいしゃ",
+          "audioText": "かいしゃ",
+          "hint": "Kosakata N5",
+          "romaji": "kaisha",
+          "meaning": "Perusahaan",
+          "exampleJp": "あしたかいしゃへいきます。",
+          "exampleId": "Besok saya pergi ke perusahaan."
+        },
+        {
+          "id": "v-12",
+          "front": "じかん",
+          "audioText": "じかん",
+          "hint": "Kosakata N5",
+          "romaji": "jikan",
+          "meaning": "Waktu / jam",
+          "exampleJp": "じかんがありますか。",
+          "exampleId": "Apakah ada waktu?"
+        },
+        {
+          "id": "v-13",
+          "front": "きょう",
+          "audioText": "きょう",
+          "hint": "Kosakata N5",
+          "romaji": "kyou",
+          "meaning": "Hari ini",
+          "exampleJp": "きょうはいそがしいです。",
+          "exampleId": "Hari ini sibuk."
+        },
+        {
+          "id": "v-14",
+          "front": "あした",
+          "audioText": "あした",
+          "hint": "Kosakata N5",
+          "romaji": "ashita",
+          "meaning": "Besok",
+          "exampleJp": "あした9じにきます。",
+          "exampleId": "Besok datang pukul 9."
+        },
+        {
+          "id": "v-15",
+          "front": "きのう",
+          "audioText": "きのう",
+          "hint": "Kosakata N5",
+          "romaji": "kinou",
+          "meaning": "Kemarin",
+          "exampleJp": "きのうべんきょうしました。",
+          "exampleId": "Kemarin saya belajar."
+        },
+        {
+          "id": "v-16",
+          "front": "やすみ",
+          "audioText": "やすみ",
+          "hint": "Kosakata N5",
+          "romaji": "yasumi",
+          "meaning": "Libur / istirahat",
+          "exampleJp": "にちようびはやすみです。",
+          "exampleId": "Hari Minggu libur."
+        },
+        {
+          "id": "v-17",
+          "front": "みず",
+          "audioText": "みず",
+          "hint": "Kosakata N5",
+          "romaji": "mizu",
+          "meaning": "Air",
+          "exampleJp": "みずをのみます。",
+          "exampleId": "Minum air."
+        },
+        {
+          "id": "v-18",
+          "front": "ごはん",
+          "audioText": "ごはん",
+          "hint": "Kosakata N5",
+          "romaji": "gohan",
+          "meaning": "Nasi / makan",
+          "exampleJp": "ごはんをたべます。",
+          "exampleId": "Makan nasi."
+        },
+        {
+          "id": "v-19",
+          "front": "トイレ",
+          "audioText": "トイレ",
+          "hint": "Kosakata N5",
+          "romaji": "toire",
+          "meaning": "Toilet",
+          "exampleJp": "トイレはどこですか。",
+          "exampleId": "Toilet di mana?"
+        },
+        {
+          "id": "v-20",
+          "front": "えき",
+          "audioText": "えき",
+          "hint": "Kosakata N5",
+          "romaji": "eki",
+          "meaning": "Stasiun",
+          "exampleJp": "えきまであるきます。",
+          "exampleId": "Berjalan kaki sampai stasiun."
+        },
+        {
+          "id": "v-21",
+          "front": "でんしゃ",
+          "audioText": "でんしゃ",
+          "hint": "Kosakata N5",
+          "romaji": "densha",
+          "meaning": "Kereta",
+          "exampleJp": "でんしゃでいきます。",
+          "exampleId": "Pergi naik kereta."
+        },
+        {
+          "id": "v-22",
+          "front": "バス",
+          "audioText": "バス",
+          "hint": "Kosakata N5",
+          "romaji": "basu",
+          "meaning": "Bus",
+          "exampleJp": "バスをまちます。",
+          "exampleId": "Menunggu bus."
+        },
+        {
+          "id": "v-23",
+          "front": "うち",
+          "audioText": "うち",
+          "hint": "Kosakata N5",
+          "romaji": "uchi",
+          "meaning": "Rumah",
+          "exampleJp": "うちへかえります。",
+          "exampleId": "Pulang ke rumah."
+        },
+        {
+          "id": "v-24",
+          "front": "へや",
+          "audioText": "へや",
+          "hint": "Kosakata N5",
+          "romaji": "heya",
+          "meaning": "Kamar",
+          "exampleJp": "へやをそうじします。",
+          "exampleId": "Membersihkan kamar."
+        },
+        {
+          "id": "v-25",
+          "front": "なまえ",
+          "audioText": "なまえ",
+          "hint": "Kosakata N5",
+          "romaji": "namae",
+          "meaning": "Nama",
+          "exampleJp": "おなまえはなんですか。",
+          "exampleId": "Siapa nama Anda?"
+        },
+        {
+          "id": "v-26",
+          "front": "せんせい",
+          "audioText": "せんせい",
+          "hint": "Kosakata N5",
+          "romaji": "sensei",
+          "meaning": "Guru / instruktur",
+          "exampleJp": "せんせいにききます。",
+          "exampleId": "Bertanya kepada guru."
+        },
+        {
+          "id": "v-27",
+          "front": "がくせい",
+          "audioText": "がくせい",
+          "hint": "Kosakata N5",
+          "romaji": "gakusei",
+          "meaning": "Pelajar / siswa",
+          "exampleJp": "わたしはがくせいです。",
+          "exampleId": "Saya pelajar."
+        },
+        {
+          "id": "v-28",
+          "front": "ともだち",
+          "audioText": "ともだち",
+          "hint": "Kosakata N5",
+          "romaji": "tomodachi",
+          "meaning": "Teman",
+          "exampleJp": "ともだちとはなします。",
+          "exampleId": "Berbicara dengan teman."
+        },
+        {
+          "id": "v-29",
+          "front": "おかね",
+          "audioText": "おかね",
+          "hint": "Kosakata N5",
+          "romaji": "okane",
+          "meaning": "Uang",
+          "exampleJp": "おかねをはらいます。",
+          "exampleId": "Membayar uang."
+        },
+        {
+          "id": "v-30",
+          "front": "やすい",
+          "audioText": "やすい",
+          "hint": "Kosakata N5",
+          "romaji": "yasui",
+          "meaning": "Murah",
+          "exampleJp": "このみせはやすいです。",
+          "exampleId": "Toko ini murah."
+        },
+        {
+          "id": "v-31",
+          "front": "たかい",
+          "audioText": "たかい",
+          "hint": "Kosakata N5",
+          "romaji": "takai",
+          "meaning": "Mahal / tinggi",
+          "exampleJp": "ちょっとたかいです。",
+          "exampleId": "Agak mahal."
+        },
+        {
+          "id": "v-32",
+          "front": "おおきい",
+          "audioText": "おおきい",
+          "hint": "Kosakata N5",
+          "romaji": "ookii",
+          "meaning": "Besar",
+          "exampleJp": "おおきいはこです。",
+          "exampleId": "Kotak besar."
+        },
+        {
+          "id": "v-33",
+          "front": "ちいさい",
+          "audioText": "ちいさい",
+          "hint": "Kosakata N5",
+          "romaji": "chiisai",
+          "meaning": "Kecil",
+          "exampleJp": "ちいさいかぎです。",
+          "exampleId": "Kunci kecil."
+        },
+        {
+          "id": "v-34",
+          "front": "はやい",
+          "audioText": "はやい",
+          "hint": "Kosakata N5",
+          "romaji": "hayai",
+          "meaning": "Cepat / awal",
+          "exampleJp": "あさはやくおきます。",
+          "exampleId": "Bangun pagi lebih awal."
+        },
+        {
+          "id": "v-35",
+          "front": "ゆっくり",
+          "audioText": "ゆっくり",
+          "hint": "Kosakata N5",
+          "romaji": "yukkuri",
+          "meaning": "Pelan-pelan",
+          "exampleJp": "ゆっくりはなしてください。",
+          "exampleId": "Tolong bicara pelan-pelan."
+        },
+        {
+          "id": "v-36",
+          "front": "あぶない",
+          "audioText": "あぶない",
+          "hint": "Kosakata N5",
+          "romaji": "abunai",
+          "meaning": "Berbahaya",
+          "exampleJp": "ここはあぶないです。",
+          "exampleId": "Di sini berbahaya."
+        },
+        {
+          "id": "v-37",
+          "front": "だいじょうぶ",
+          "audioText": "だいじょうぶ",
+          "hint": "Kosakata N5",
+          "romaji": "daijoubu",
+          "meaning": "Tidak apa-apa / aman",
+          "exampleJp": "だいじょうぶですか。",
+          "exampleId": "Apakah tidak apa-apa?"
+        },
+        {
+          "id": "v-38",
+          "front": "つかれました",
+          "audioText": "つかれました",
+          "hint": "Kosakata N5",
+          "romaji": "tsukaremashita",
+          "meaning": "Lelah / capek",
+          "exampleJp": "きょうはつかれました。",
+          "exampleId": "Hari ini saya lelah."
+        },
+        {
+          "id": "v-39",
+          "front": "きゅうけい",
+          "audioText": "きゅうけい",
+          "hint": "Kosakata N5",
+          "romaji": "kyuukei",
+          "meaning": "Istirahat (shift kerja)",
+          "exampleJp": "10ふんきゅうけいします。",
+          "exampleId": "Istirahat 10 menit."
+        },
+        {
+          "id": "v-40",
+          "front": "ほうこく",
+          "audioText": "ほうこく",
+          "hint": "Kosakata N5",
+          "romaji": "houkoku",
+          "meaning": "Laporan kerja",
+          "exampleJp": "しゃちょうにほうこくします。",
+          "exampleId": "Melapor kepada direktur."
+        },
+        {
+          "id": "v-41",
+          "front": "れんらく",
+          "audioText": "れんらく",
+          "hint": "Kosakata N5",
+          "romaji": "renraku",
+          "meaning": "Kontak / kabar",
+          "exampleJp": "あとでれんらくします。",
+          "exampleId": "Nanti saya hubungi."
+        },
+        {
+          "id": "v-42",
+          "front": "そうだん",
+          "audioText": "そうだん",
+          "hint": "Kosakata N5",
+          "romaji": "soudan",
+          "meaning": "Konsultasi",
+          "exampleJp": "せんぱいにそうだんします。",
+          "exampleId": "Berkonsultasi dengan senior."
+        },
+        {
+          "id": "v-43",
+          "front": "ルール",
+          "audioText": "ルール",
+          "hint": "Kosakata N5",
+          "romaji": "ruuru",
+          "meaning": "Aturan",
+          "exampleJp": "ルールをまもります。",
+          "exampleId": "Mematuhi aturan."
+        },
+        {
+          "id": "v-44",
+          "front": "あんぜん",
+          "audioText": "あんぜん",
+          "hint": "Kosakata N5",
+          "romaji": "anzen",
+          "meaning": "Keselamatan / aman",
+          "exampleJp": "あんぜんがだいじです。",
+          "exampleId": "Keselamatan itu penting."
+        },
+        {
+          "id": "v-45",
+          "front": "そうじ",
+          "audioText": "そうじ",
+          "hint": "Kosakata N5",
+          "romaji": "souji",
+          "meaning": "Bersih-bersih",
+          "exampleJp": "まいにちそうじします。",
+          "exampleId": "Membersihkan setiap hari."
+        },
+        {
+          "id": "v-46",
+          "front": "はじめる",
+          "audioText": "はじめる",
+          "hint": "Kosakata N5",
+          "romaji": "hajimeru",
+          "meaning": "Memulai",
+          "exampleJp": "しごとをはじめます。",
+          "exampleId": "Memulai pekerjaan."
+        },
+        {
+          "id": "v-47",
+          "front": "おわる",
+          "audioText": "おわる",
+          "hint": "Kosakata N5",
+          "romaji": "owaru",
+          "meaning": "Selesai",
+          "exampleJp": "5じにおわります。",
+          "exampleId": "Selesai pukul 5."
+        },
+        {
+          "id": "v-48",
+          "front": "てつだう",
+          "audioText": "てつだう",
+          "hint": "Kosakata N5",
+          "romaji": "tetsudau",
+          "meaning": "Membantu",
+          "exampleJp": "てつだいましょうか。",
+          "exampleId": "Boleh saya bantu?"
+        },
+        {
+          "id": "v-49",
+          "front": "まつ",
+          "audioText": "まつ",
+          "hint": "Kosakata N5",
+          "romaji": "matsu",
+          "meaning": "Menunggu",
+          "exampleJp": "ちょっとまってください。",
+          "exampleId": "Tolong tunggu sebentar."
+        },
+        {
+          "id": "v-50",
+          "front": "がんばります",
+          "audioText": "がんばります",
+          "hint": "Kosakata N5",
+          "romaji": "ganbarimasu",
+          "meaning": "Saya akan berusaha!",
+          "exampleJp": "きょうもがんばります。",
+          "exampleId": "Hari ini juga semangat berusaha!"
+        }
+      ]
+    }
+  ]
+}

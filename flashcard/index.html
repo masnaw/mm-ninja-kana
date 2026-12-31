@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard Bahasa Jepang — Muda Mendunia Play</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102B60'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23FFB800' stroke-width='3'/%3E%3Ctext x='32' y='42' font-size='28' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%23FFB800'%3EM%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Latihan interaktif 46 Hiragana, 46 Katakana, dan 50 Kosakata Dasar Kerja & Sehari-hari N5 lengkap dengan audio pelafalan Jepang.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="back-link" href="../">← Semua Games</a>
+      <span class="brand-tag">MUDA MENDUNIA PLAY</span>
+    </header>
+
+    <section class="intro">
+      <h1>Flashcard Bahasa Jepang</h1>
+      <p>Ketuk kartu atau tekan <kbd>Spasi</kbd> untuk membalik. Kartu yang ditandai <strong>Belum Hafal</strong> otomatis muncul kembali.</p>
+    </section>
+
+    <nav class="deck-tabs" aria-label="Pilih dek latihan" id="deckTabs"></nav>
+
+    <section class="stats" aria-live="polite">
+      <div class="stats-row">
+        <span id="deckTitle">Memuat dek...</span>
+        <span id="progressText">0 / 0 hafal</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="stats-sub">
+        <span id="queueText">Tersisa sesi ini: 0 kartu</span>
+        <button type="button" class="link-btn" id="resetBtn">Reset progres dek</button>
+      </div>
+    </section>
+
+    <p class="speech-note" id="speechNote" hidden></p>
+
+    <section class="stage" id="cardStage">
+      <button type="button" class="flashcard" id="flashcard" aria-label="Ketuk untuk membalik kartu">
+        <span class="card-face card-front">
+          <span class="face-label" id="frontLabel">DEPAN • KETUK UNTUK BALIK</span>
+          <span class="kana-main" id="cardFrontText">あ</span>
+          <span class="face-hint" id="cardHint"></span>
+        </span>
+        <span class="card-face card-back">
+          <span class="face-label">BELAKANG</span>
+          <span class="romaji" id="cardRomaji">a</span>
+          <span class="meaning" id="cardMeaning">Bunyi "a" seperti pada "apa"</span>
+          <span class="example-box">
+            <span class="example-jp" id="cardExampleJp"></span>
+            <span class="example-id" id="cardExampleId"></span>
+          </span>
+        </span>
+      </button>
+
+      <div class="audio-row">
+        <button type="button" class="btn btn-audio" id="audioBtn">🔊 Dengarkan Pelafalan</button>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-review" id="reviewBtn">↺ Belum Hafal</button>
+        <button type="button" class="btn btn-known" id="knownBtn">✓ Sudah Hafal</button>
+      </div>
+    </section>
+
+    <section class="done-card" id="doneCard" hidden>
+      <div class="done-icon" aria-hidden="true">🎉</div>
+      <h2>Mantap! Dek Selesai</h2>
+      <p id="doneSummary">Semua kartu di dek ini sudah kamu tandai hafal.</p>
+      <div class="done-actions">
+        <button type="button" class="btn btn-known" id="restartDeckBtn">Ulangi Dek Ini</button>
+        <a class="btn btn-audio" href="https://member.mudamendunia.id">Buka Area Member →</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <a href="https://member.mudamendunia.id">Area Member</a> •
+      <a href="https://mudamendunia.id/kursus-gratis/?utm_source=mm_flashcard">Kursus Gratis</a> •
+      <span>Belajar, Berdampak, Mendunia</span>
+    </footer>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
